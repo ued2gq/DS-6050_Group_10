@@ -1,0 +1,44 @@
+{
+  "SEED": 55,
+  "HISTORY_STEPS": 30,
+  "BATCH_SIZE": 128,
+  "MAX_EPOCHS": 35,
+  "PATIENCE": 7,
+  "LR": 0.001,
+  "HID_DIM": 128,
+  "N_LAYERS": 2,
+  "DROPOUT": 0.2,
+  "TEACHER_FORCING_RATIO": 0.5,
+  "K_NEIGHBORS": 5,
+  "N_HEADS": 4,
+  "D_LATENT": 64,
+  "TRAIN_WEEKS": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "VAL_WEEKS": [
+    13,
+    14,
+    15
+  ],
+  "TEST_WEEKS": [
+    16,
+    17,
+    18
+  ],
+  "mode": "original-plus-ablation",
+  "device": "cuda",
+  "torch_version": "2.14.1+cu130",
+  "canonicalization": false,
+  "game_bootstrap_repetitions": 2000
+}

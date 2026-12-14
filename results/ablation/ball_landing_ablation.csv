@@ -1,0 +1,5 @@
+Split,Model,RMSE,ADE,FDE,Frames,Trajectories
+Validation,GRU with ball landing,1.0423121,0.8945615,1.7077364,95156,7464
+Validation,GRU without ball landing,1.420762,1.2073154,2.2834873,95156,7464
+Test,GRU with ball landing,1.1044111,0.88766426,1.6870098,99266,7965
+Test,GRU without ball landing,1.4575245,1.1763494,2.2068372,99266,7965

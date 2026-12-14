@@ -1,0 +1,5 @@
+Role,Model,RMSE,ADE,FDE,Frames,Trajectories
+Defensive Coverage,With ball landing,1.1962779,0.97237396,1.8558383,70988,5510
+Defensive Coverage,Without ball landing,1.5755006,1.2777338,2.4721122,70988,5510
+Targeted Receiver,With ball landing,0.8301456,0.6750125,1.308091,28278,2455
+Targeted Receiver,Without ball landing,1.107298,0.92183787,1.6114546,28278,2455

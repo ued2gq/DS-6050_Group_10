@@ -1,0 +1,17 @@
+{
+  "baseline_source": "with-ball checkpoint from this run",
+  "seed": 55,
+  "max_epochs": 35,
+  "patience": 7,
+  "batch_size": 128,
+  "teacher_forcing_training": 0.5,
+  "teacher_forcing_evaluation": 0.0,
+  "bootstrap_repetitions": 2000,
+  "removed_features": [
+    "ball_dx",
+    "ball_dy"
+  ],
+  "mask_value": 0.0,
+  "device": "cuda",
+  "torch_version": "2.14.1+cu130"
+}
